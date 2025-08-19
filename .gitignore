@@ -1,0 +1,7 @@
+.env
+config/secrets/
+terraform*
+.terraform*
+backend.tf
+**/__pycache__/
+logs/

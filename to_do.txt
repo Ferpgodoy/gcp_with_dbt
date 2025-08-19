@@ -1,0 +1,5 @@
+construir testes/qualidade de dados
+construir processo de CI (continuous integration) - menos importante
+usar dbt 
+
+fontes de custo do projeto: GCS, BigQuery e Astronomer

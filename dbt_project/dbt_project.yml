@@ -1,0 +1,29 @@
+name: 'dbt_project'
+version: '1.0.0'
+
+# Perfil do DBT para conectar ao BigQuery
+profile: 'dbt_project'
+
+# Caminhos onde o DBT vai procurar os arquivos
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:         
+  - "target"
+  - "dbt_packages"
+
+# Configurações de models por pasta
+models:
+  dbt_project:
+    bronze:
+      +dataset: "bronze"
+      +materialized: "incremental"
+    silver:
+      +dataset: "silver"
+      +materialized: "incremental"
+    gold:
+      +dataset: "gold"

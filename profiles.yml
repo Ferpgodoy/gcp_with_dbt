@@ -4,11 +4,11 @@ dbt_project:
       dataset: "dbt"
       job_execution_timeout_seconds: 300
       job_retries: 1
-      keyfile: ../config/secrets/gcp_credentials.json
-      location: us-central1
+      keyfile: "{{ env_var('GOOGLE_APPLICATION_CREDENTIALS') }}"
+      location: "{{ env_var('REGION') }}"
       method: service-account
       priority: interactive
-      project: projeto-1-dw
-      threads: 1
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      threads: 4
       type: bigquery
   target: dev

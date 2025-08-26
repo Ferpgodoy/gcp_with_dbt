@@ -6,7 +6,7 @@ sources:
     tables:
       - name: candidates
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/consulta_cand/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/consulta_cand/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -15,7 +15,7 @@ sources:
             allow_quoted_newlines: true
       - name: candidate_assets
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/bem_candidato/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/bem_candidato/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -24,7 +24,7 @@ sources:
             allow_quoted_newlines: true            
       - name: candidate_social_media
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/rede_social_candidato/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/rede_social_candidato/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -33,7 +33,7 @@ sources:
             allow_quoted_newlines: true
       - name: electorate_profile
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/perfil_eleitorado/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/perfil_eleitorado/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -42,7 +42,7 @@ sources:
             allow_quoted_newlines: true
       - name: positions
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/consulta_vagas/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/consulta_vagas/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -51,7 +51,7 @@ sources:
             allow_quoted_newlines: true
       - name: revocation_reason
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/motivo_cassacao/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/motivo_cassacao/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1
@@ -60,7 +60,7 @@ sources:
             allow_quoted_newlines: true
       - name: voting_section_details
         external:
-          location: "gs://projeto_1_dw_raw/eleicoes/detalhe_votacao_secao/{{ var('year') }}/*.csv"
+          location: "gs://{{ env_var('GCP_BUCKET_NAME') }}/eleicoes/detalhe_votacao_secao/{{ var('year') }}/*.csv"
           options:
             format: CSV
             skip_leading_rows: 1

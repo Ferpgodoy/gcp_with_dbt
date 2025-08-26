@@ -5,3 +5,4 @@ terraform*
 backend.tf
 **/__pycache__/
 logs/
+venv/

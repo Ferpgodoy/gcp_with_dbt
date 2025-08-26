@@ -1,5 +1,4 @@
-construir testes/qualidade de dados
-construir processo de CI (continuous integration) - menos importante
-usar dbt 
+Estudar como vincular dbt com airflow
+Criar testes e outras features do dbt
 
-fontes de custo do projeto: GCS, BigQuery e Astronomer
+fontes de custo do projeto: GCS, BigQuery
